@@ -1,11 +1,13 @@
 ---
-title: "a-finchparsons"
+title: "Alex Parsons"
+image: ap.JPG
+about: 
+  template: trestles
+  image-shape: rectangle
+  image-width: 20em
+  links:
+    - text: LinkedIn
+      href: https://www.instagram.com/soupwcyrus/
+    - text: Email
+      href: mailto:soup_with_cyrus@gmail.com
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```

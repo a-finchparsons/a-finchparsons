@@ -3,17 +3,21 @@ project:
   output-dir: docs
 
 website:
-  title: "a-finchparsons"
+  title: "Alex Parsons"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - Projects.qmd
+      - Resume.qmd
+      - href: creative.qmd
+        text: Creative Writing
 
 format:
   html:
     theme:
-      - cosmo
+      - minty
       - brand
     css: styles.css
     toc: true
