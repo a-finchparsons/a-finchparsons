@@ -3,11 +3,19 @@ title: "Alex Parsons"
 image: ap.JPG
 about: 
   template: trestles
-  image-shape: rectangle
-  image-width: 20em
+  image-shape: rounded
+  image-width: 25em
   links:
-    - text: LinkedIn
-      href: https://www.instagram.com/soupwcyrus/
-    - text: Email
-      href: mailto:soup_with_cyrus@gmail.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/alexnparsons/
+    - icon: envelope 
+      text: Email
+      href: mailto:alexnichole_parsons@gmail.com
 ---
+
+Hello! As an emerging professional in the field of ecosystem science and sustainability, I am interested in advancing climate adaptation and risk management strategies informed by the interconnected health of humans, more than-human-animals, and the environment. My prior experience as a program manager in higher education allowed me to develop proven skills in strategic planning, relationship building, and collaboration centered on fostering connection while improving processes and experiences. I seek to apply these skills to further equitable solutions that mitigate the climate crisis and prioritize the well-being of communities and ecosystems alike.
+
+On the weekends (or whenever there's time!), I can be found out in the garden, dancing, or lounging with my cats Willow and Cyrus.
+
+I invite you to explore the site and learn more about me through a selection of my academic and creative projects!

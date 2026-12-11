@@ -5,22 +5,25 @@ project:
 website:
   title: "Alex Parsons"
   navbar:
-    left:
+    right:
       - href: index.qmd
         text: Home
-      - about.qmd
       - Projects.qmd
-      - Resume.qmd
+      - href: Resume.qmd
+        text: Resume
       - href: creative.qmd
         text: Creative Writing
-
+  page-footer:
+    left: Copyright 2026, Alex Parsons
+    
 format:
   html:
     theme:
-      - minty
-      - brand
+      light: minty
+      dark: morph
     css: styles.css
     toc: true
+    page-layout: full
 
 editor: visual
 
