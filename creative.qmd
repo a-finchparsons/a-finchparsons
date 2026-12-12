@@ -1,3 +1,9 @@
 ---
-title: "Creative Writing"
+title: "Poems & Short Stories"
+
+listing:
+  contents: poems
+  type: grid
 ---
+
+A collection of some of my creative writing.

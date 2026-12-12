@@ -12,18 +12,18 @@ website:
       - href: Resume.qmd
         text: Resume
       - href: creative.qmd
-        text: Creative Writing
+        text: Poems & Short Stories
   page-footer:
-    left: Copyright 2026, Alex Parsons
+    left: Copyright 2026, ANP
     
 format:
   html:
-    theme:
-      light: minty
-      dark: morph
-    css: styles.css
-    toc: true
+    theme: 
+      - minty
+      - styles.scss
+    mainfont: Delius
+    toc: false
     page-layout: full
-
+    
 editor: visual
 
