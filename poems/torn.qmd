@@ -1,10 +1,10 @@
 ---
 title: "Torn"
 format: html
+image: /poems/torn.jpg
 ---
 
-| Plato was just a little boy 
-| the night the birds stopped singing.
+| Plato was just a little boy the night the birds stopped singing.
 | Clouds billowed overhead, a spectrum of
 | deep ashy grays, purples, blacks.
 | 

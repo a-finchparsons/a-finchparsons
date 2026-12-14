@@ -4,6 +4,24 @@ title: "Poems & Short Stories"
 listing:
   contents: poems
   type: grid
+  fields: [title, image, description]
+  max-description-length: 85
 ---
 
-A collection of some of my creative writing.
+A curated collection of my creative writing pieces.
+
+```{=html}
+<style>
+.listing-description {
+  margin-top: 0.75rem;
+}
+
+.listing-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+</style>
+```
+
