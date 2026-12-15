@@ -1,0 +1,15 @@
+{
+  "hash": "e48ba180de3f8492ae384473d52fc72b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Projects\"\n---\n\n[**Environmental Data Science Course**]{.underline}\n\nDuring the first semester of my graduate program in Ecosystem Science and Sustainability, I was introduced to the programming language R in an introductory Environmental Data Science course. Below are a few projects that I completed while learning to explore and analyze large environmental datasets.\n\n\n\n\n::: {.cell}\n\n:::\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

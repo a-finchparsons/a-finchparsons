@@ -1,3 +1,27 @@
 ---
 title: "Projects"
 ---
+
+During the first semester of my graduate program in Ecosystem Science and Sustainability, I was introduced to the programming language R in an introductory Environmental Data Science course. Below are a few projects that I completed while learning to explore and analyze large environmental datasets.
+
+::: {style="font-weight: bold;"}
+| [**Geospatial Static Map Project**]{.underline}
+:::
+
+| For the below map challenge, we were asked to: "create the most compelling, informative, or creative map using the techniques from this course" that met a series of specified requirements. My map shows where hydropower plants are located in Colorado, and the proximity of those plants to rivers and four populous Colorado front range cities (Denver, Boulder, Colorado Springs, and Fort Collins). When thinking through what data to present, I was curious if hydropower plants were usually found close to larger cities, and whether there were any specific river trends I could identify.
+| 
+| 
+
+![Static map for Geospatial assignment](Static_Map_AP.png)
+
+<hr>
+
+::: {style="font-weight: bold;"}
+| [**"Good Map" Project**]{.underline}
+:::
+
+| Earlier on in the semester, we were tasked with creating a "good map" and a "bad map" based off of what we had learned thus far about using ggplot in R. I created the below for my example of a good map.
+| 
+| 
+
+![](radiation.png){fig-align="center"}
